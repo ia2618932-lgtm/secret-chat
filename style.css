@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Kiwi+Maru:wght@400;500&family=Silkscreen:wght@400;700&display=swap');
+:root{--violet:#8464db;--deep:#6552c7;--pink:#f5b6df;--pale:#ffe8fa;--ink:#6553bd;--line:#9276e7;--glass:#fff0ff}
+*{box-sizing:border-box}
+body{margin:0;background:#d8c6f9;color:var(--ink);font-family:"DotGothic16",monospace;overflow-x:hidden}
+.desktop{position:relative;min-height:100vh;padding:0 18px 62px 108px;overflow:hidden;background:
+linear-gradient(90deg,#eecff7aa,#d3c2ff55 42%,#a6b4ff44),
+radial-gradient(ellipse at 72% 24%,#fff1ff 0,transparent 38%),
+linear-gradient(145deg,#f4dafa,#c4b9fa 55%,#9da9ed)}
+.desktop:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:linear-gradient(0deg,transparent 96%,#fff 97%),linear-gradient(90deg,transparent 96%,#fff 97%);background-size:4px 4px;mix-blend-mode:screen}
+.wallpaper-grid{position:absolute;inset:32px 0 52px 0;pointer-events:none;background:
+linear-gradient(90deg,transparent 0 57%,#a58ce4 57.2%,transparent 57.5%),
+repeating-linear-gradient(135deg,transparent 0 28px,#b49ce9aa 29px 30px,transparent 31px 58px);
+opacity:.18}
+.topbar{height:34px;margin:0 -18px 0 -108px;padding:0 12px;display:flex;align-items:center;gap:8px;background:linear-gradient(#c8a8fa,#a78af0);border-bottom:2px solid #765dd2;color:#fff;font-family:"Silkscreen",monospace;font-size:11px;box-shadow:0 2px 5px #5841a655;position:relative;z-index:2}
+.tiny-heart{font-size:20px}.topbar nav{display:flex;gap:16px;margin-left:28px;color:#5949b6}.top-actions{margin-left:auto;display:flex;gap:4px}.top-actions i,.top-actions b,.win-controls i,.win-controls b{font-style:normal;width:19px;height:18px;display:grid;place-items:center;border:2px solid #6d59c6;background:#e6d4ff;color:#5746b4;box-shadow:inset 1px 1px #fff}
+.launcher{position:absolute;left:15px;top:72px;width:78px;display:flex;flex-direction:column;gap:22px;z-index:2}
+.app-icon{height:78px;display:flex;align-items:center;flex-direction:column;gap:5px;color:#745ac8;text-shadow:0 1px #fff;font-size:11px}
+.app-icon .emoji{font-family:sans-serif;font-size:29px;line-height:43px;width:48px;height:43px;text-align:center;border:2px solid #9674df;border-radius:8px;background:linear-gradient(145deg,#fff0fb,#e7c7f6);box-shadow:2px 3px 0 #8b70d6, inset 1px 1px #fff}
+.window{background:#fbeaff;border:3px solid #8d70df;box-shadow:3px 4px 0 #634cc0,0 0 0 1px #fff,inset 1px 1px #fff;position:relative;z-index:1}
+.main-window{width:min(100%,780px);margin:48px auto 90px;min-height:550px;padding:0 10px 9px}
+.titlebar{height:34px;margin:0 -10px 8px;padding:0 8px;display:flex;align-items:center;gap:7px;background:linear-gradient(90deg,#e7b8f3,#bda5fa);border-bottom:2px solid #8d70df;color:#5d50b9;font-family:"Silkscreen",monospace;font-size:11px}
+.window-mark{font-size:17px}.win-controls{margin-left:auto;display:flex;gap:4px}.win-controls i,.win-controls b{width:20px;height:19px;font-size:13px}
+.toolbar{height:33px;display:flex;align-items:center;gap:10px;padding:0 12px;margin-bottom:10px;background:linear-gradient(90deg,#e9b5ef,#d5b6fa);border:2px solid #9c7fe5;color:#6856c4;font-family:"Silkscreen",monospace;font-size:10px;box-shadow:inset 1px 1px #fff}
+.kaomoji{margin-left:auto}.skip{padding:7px 10px;border-left:2px solid #a58be9}
+.panel{background:#fff0ff;border:2px solid #a58ae8;min-height:420px;padding:28px;box-shadow:inset 0 0 0 2px #fff}
+.home-sticker{text-align:center;color:#d879c8;font-family:"Silkscreen",monospace;font-size:12px;margin:4px 0 13px}
+.panel h1{font-family:"Kiwi Maru",serif;text-align:center;font-size:23px;color:#705bc6;margin:8px 0}
+.intro{text-align:center;font-size:12px;color:#987acb;line-height:1.9;margin:0 0 23px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:11px;color:#755ec6;margin:14px 0}
+input{display:block;width:100%;margin-top:7px;padding:12px 13px;background:#fff8ff;border:2px solid #c6a9ee;box-shadow:inset 1px 1px #fff;color:#6452b5;font:12px "DotGothic16",monospace;outline:none;border-radius:0}
+input:focus{border-color:#e38dd4;box-shadow:0 0 0 2px #f6c4ed}
+input::placeholder{color:#bca8d5}
+button{font-family:"Silkscreen","DotGothic16",monospace;cursor:pointer;border:2px solid #8d70df;border-radius:0;padding:11px 14px;color:#6552bf;background:linear-gradient(#fff0ff,#e8c9f7);box-shadow:2px 3px 0 #8d70df}
+button:hover{filter:brightness(1.04);transform:translateY(-1px)}
+button:active{box-shadow:1px 1px 0 #8d70df;transform:translate(1px,2px)}
+.primary{display:block;width:100%;margin:12px 0 0;background:linear-gradient(#f8c5eb,#e6a8e2);color:#6c4fba}
+.secondary{display:block;width:100%;background:linear-gradient(#e9d9ff,#cdbafa)}
+.or{text-align:center;color:#a58bd4;font:10px "Silkscreen",monospace;margin:18px 0 3px}
+.error{color:#d25da6;font-size:11px;min-height:16px}.fineprint{text-align:center;color:#ad92c8;font-size:10px;line-height:1.8;margin:14px 0 0}
+.statusbar{height:25px;display:flex;align-items:center;gap:10px;margin-top:7px;padding:0 8px;border:2px solid #a58be8;background:#f5dcfb;color:#8d76d1;font-size:9px}.status-line{flex:1;height:13px;border:1px solid #b89eea;background:repeating-linear-gradient(90deg,#e7d4fa 0 18px,#f8e8ff 18px 20px)}
+.stats-window{position:absolute;right:28px;top:410px;width:245px}.stats-window .titlebar{margin-bottom:0}.stats-content{padding:13px 14px 15px;background:#fff0ff}.stat-label{font-size:10px;color:#7863c5;margin:7px 0 2px}.followers{font:700 19px "Silkscreen",monospace;color:#8962d5}.stat-number{display:flex;align-items:baseline;gap:7px;color:#b77acb;font-size:12px}.stat-number b{font:700 21px "Silkscreen",monospace;color:#6f5acb}.stat-number small{font-size:9px;color:#987dc9}.meter{height:10px;background:#e9d9f7;margin:5px 0 10px;border:1px solid #d0b9ee}.meter i{display:block;height:100%;background:linear-gradient(90deg,#7d9fe7,#c68bdf)}
+.chat-panel{padding:20px 22px}.chat-heading{display:flex;align-items:center;justify-content:space-between}.chat-heading h1{text-align:left;margin:4px 0 12px;font-size:21px}.eyebrow{font:10px "Silkscreen",monospace;color:#a47bdb;letter-spacing:.08em}.online{font-size:10px;background:#e9f5ff;color:#658bd1;border:1px solid #aac6ee;padding:7px 10px}.invite{display:flex;align-items:center;gap:8px;background:#f9e9ff;border:1px solid #c6a9ee;padding:9px;margin-bottom:10px}.invite span{font:9px "Silkscreen",monospace;white-space:nowrap}.invite code{font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;color:#8665c8}.copy{padding:6px 9px;font-size:9px}.notice{font-size:10px;color:#9278c8;margin:10px 0}.messages{height:300px;overflow-y:auto;background:#fff8ff;border:2px solid #c9b1ed;padding:13px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;align-self:flex-start}.msg.mine{align-self:flex-end}.meta{font-size:9px;color:#a58cc9;margin:0 0 4px 3px}.bubble{background:#e9e4ff;border:1px solid #bba9ef;padding:9px 11px;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;color:#6657b9}.mine .bubble{background:#f9dafa;border-color:#e8aee1;color:#8759ad}.system{align-self:center;color:#a38acb;font-size:9px;padding:4px 9px;background:#f7eaff;border:1px solid #e3d0f7}
+.composer{display:flex;gap:8px;margin-top:10px}.composer input{margin:0;min-width:0}.send{white-space:nowrap;padding:9px 12px}.leave{display:block;margin:12px auto 0;font-size:9px;padding:7px 12px}.chat-panel .fineprint{font-size:9px}
+.floating-note{position:absolute;left:12%;bottom:115px;width:108px;height:65px;border:2px solid #a080e2;background:#f5d7f6bb;display:grid;place-items:center;font-size:28px;transform:rotate(-4deg);box-shadow:2px 3px #9474d8}.floating-note small{font:8px "Silkscreen",monospace}
+.taskbar{position:fixed;bottom:0;left:0;right:0;height:48px;z-index:5;background:linear-gradient(#e7c9fa,#c6aaf3);border-top:3px solid #9678df;box-shadow:0 -2px 6px #674caa33;display:flex;align-items:center;gap:7px;padding:5px 8px;color:#6754bd}
+.start-button{height:34px;padding:5px 13px;background:linear-gradient(#fff1ff,#d8c0f8);font-size:11px}.task-icon{height:32px;min-width:34px;display:grid;place-items:center;border:1px solid #9c83df;background:#efdafa;font-size:17px}.task-tab{height:31px;min-width:110px;padding:7px 9px;background:#ead7f8;border:1px solid #a58be5;font-size:9px;white-space:nowrap}.task-tab.active{background:#f8e8ff;box-shadow:inset 0 0 0 1px #fff}.day{margin-left:auto;border:1px solid #9c82df;background:#f1dfff;padding:8px 15px;font:10px "Silkscreen",monospace;white-space:nowrap}
+.hidden{display:none!important}
+@media(max-width:850px){.desktop{padding-left:92px;padding-right:12px}.main-window{margin-top:35px;width:100%}.stats-window{position:relative;top:auto;right:auto;width:min(100%,300px);margin:-55px 12px 75px auto}.floating-note{display:none}}
+@media(max-width:560px){.desktop{padding:0 8px 60px 8px}.topbar{margin:0 -8px;height:31px}.topbar nav{gap:9px;margin-left:8px;font-size:9px}.launcher{display:none}.main-window{margin:18px auto 78px;padding:0 6px 7px}.titlebar{margin:0 -6px 7px}.panel{padding:19px 13px;min-height:0}.panel h1{font-size:19px}.form-grid{grid-template-columns:1fr;gap:0}.stats-window{margin:15px auto 80px}.messages{height:44vh;min-height:230px}.chat-panel{padding:15px 10px}.invite{gap:5px}.invite span{display:none}.taskbar{height:45px;gap:4px;padding:4px}.task-tab{min-width:0;flex:1;padding:7px 4px;font-size:8px}.task-icon{display:none}.start-button{font-size:9px;padding:5px 7px}.day{font-size:8px;padding:8px 6px}}

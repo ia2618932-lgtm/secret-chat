@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c9a4fa">
+  <title>NSO.exe — secret stream</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="desktop">
+    <div class="wallpaper-grid"></div>
+    <header class="topbar">
+      <span class="tiny-heart">♡</span><strong>NSO.exe</strong>
+      <nav><span>File</span><span>Edit</span><span>View</span><span>Help</span></nav>
+      <div class="top-actions"><i></i><i></i><b>×</b></div>
+    </header>
+
+    <aside class="launcher">
+      <div class="app-icon"><span class="emoji">▶</span><small>Stream</small></div>
+      <div class="app-icon"><span class="emoji">💊</span><small>Hang Out</small></div>
+      <div class="app-icon"><span class="emoji">⏰</span><small>Sleep</small></div>
+      <div class="app-icon"><span class="emoji">💗</span><small>Medication</small></div>
+      <div class="app-icon"><span class="emoji">🌐</span><small>Internet</small></div>
+      <div class="app-icon"><span class="emoji">💞</span><small>Go Out</small></div>
+    </aside>
+
+    <main class="main-window window">
+      <div class="titlebar"><span class="window-mark">✿</span><span>Stream</span><div class="win-controls"><i>−</i><i>□</i><b>×</b></div></div>
+      <div class="toolbar"><span>▶ live</span><span class="kaomoji">(｡•̀ᴗ-)✧</span><span class="skip">SKIP&nbsp; ▶▶</span></div>
+
+      <section id="home" class="panel">
+        <div class="home-sticker">♡ secret room ♡</div>
+        <h1>ひみつのチャットへようこそ</h1>
+        <p class="intro">URLとパスワードを知っている人だけの、小さな秘密基地。</p>
+        <div class="form-grid">
+          <label>ニックネーム<input id="homeName" maxlength="24" placeholder="例：ねこ"></label>
+          <label>共通パスワード<input id="homePassword" type="password" maxlength="128" placeholder="4文字以上"></label>
+        </div>
+        <button id="createBtn" class="primary">♡ 新しい部屋を作る ♡</button>
+        <div class="or">— or join a room —</div>
+        <label>招待された部屋のID<input id="roomId" autocomplete="off" placeholder="共有されたURLの部屋ID"></label>
+        <button id="joinBtn" class="secondary">部屋に入る　✧</button>
+        <p id="homeError" class="error" role="alert"></p>
+        <p class="fineprint">全員が退室すると、部屋とトーク履歴は消えます。</p>
+      </section>
+
+      <section id="chat" class="panel chat-panel hidden">
+        <div class="chat-heading"><div><span class="eyebrow">PRIVATE STREAM</span><h1>いま、ここだけ。</h1></div><span id="online" class="online">● 1人</span></div>
+        <div class="invite"><span>INVITE URL</span><code id="inviteUrl"></code><button id="copyBtn" class="copy">COPY</button></div>
+        <div class="notice">♡ URLと共通パスワードを知っている人だけが参加できます。</div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="sendForm" class="composer">
+          <input id="messageInput" maxlength="1000" autocomplete="off" placeholder="メッセージを送る..." aria-label="メッセージ">
+          <button class="primary send" type="submit">SEND ➤</button>
+        </form>
+        <button id="leaveBtn" class="leave">退室する　♡</button>
+        <p class="fineprint">最後の参加者が退室すると、この部屋と履歴は削除されます。</p>
+      </section>
+      <div class="statusbar"><span>◀</span><span class="status-line"></span><span>● CONNECTED</span></div>
+    </main>
+
+    <aside class="stats-window window">
+      <div class="titlebar"><span class="window-mark">♡</span><span>followers.exe</span><div class="win-controls"><i>−</i><i>□</i><b>×</b></div></div>
+      <div class="stats-content">
+        <div class="stat-label">Followers</div><div class="followers">♡ <span id="followerCount">000001</span></div>
+        <div class="stat-label">Stress</div><div class="stat-number">♡ <b>05</b><small>/100</small></div><div class="meter"><i style="width:5%"></i></div>
+        <div class="stat-label">Affection</div><div class="stat-number">♡ <b>72</b><small>/100</small></div><div class="meter"><i style="width:72%"></i></div>
+        <div class="stat-label">Mental Darkness</div><div class="stat-number">♡ <b>15</b><small>/100</small></div><div class="meter"><i style="width:15%"></i></div>
+      </div>
+    </aside>
+
+    <div class="floating-note">♡<small>mail</small></div>
+    <div class="taskbar">
+      <button class="start-button">♡ START</button><span class="task-icon">💊</span><span class="task-icon">🧸</span>
+      <span class="task-tab">♡ Task Manager</span><span class="task-tab">🌐 Internet</span><span class="task-tab active">✿ Stream</span>
+      <span class="day">DAY 23　☾</span>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
